@@ -1,6 +1,6 @@
 ## Steuerung
 * Im Spiel wird alles mit der linken Maustaste ausgeführt, **außer:**
-  * Einwohnern ein Ziel zuweisen(entweder Punkt auf der Karte oder Rohstoffvorkommen
+  * Einwohnern ein Ziel zuweisen(entweder Punkt auf der Karte oder Rohstoffvorkommen)
   * Bau eines Gebäudes abbrechen
 
 * Die mittlere Maustaste wird nicht benutzt
