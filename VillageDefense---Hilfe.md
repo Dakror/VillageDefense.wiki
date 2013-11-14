@@ -1,4 +1,3 @@
-# VillageDefense - Hilfe
 ## Steuerung
 * Im Spiel wird alles mit der linken Maustaste ausgeführt, **außer:**
   * Einwohnern ein Ziel zuweisen(entweder Punkt auf der Karte oder Rohstoffvorkommen
