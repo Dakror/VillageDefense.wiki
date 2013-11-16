@@ -3,7 +3,7 @@
   * Einwohnern ein Ziel zuweisen(entweder Punkt auf der Karte oder Rohstoffvorkommen)
   * Bau eines Gebäudes abbrechen
 
-* Die mittlere Maustaste wird nicht benutzt
+* Die mittlere Maustaste wird benutzt, um die Karte zu verschieben, wenn sie nicht vollständig auf den Bildschrim passt.
 * Mit F11 kann zwischen Vollbild und Fenstermodus gewechselt werden.
 
 ## Gameplay
