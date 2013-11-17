@@ -7,6 +7,7 @@
 * Während des Platzierens von Gebäuden kann mit Hoch- und nach Untenscrollen die Orientierung mancher Gebäude verändert werden.
 
 * Mit F11 kann zwischen Vollbild und Fenstermodus gewechselt werden.
+* Mit der Leertaste kann die erweiterte Resourcenübersicht angezeigt werden.
 
 ## Gameplay
 Das Spiel ist eine Mischung aus [Aufbauspiel](http://de.wikipedia.org/wiki/Wirtschaftssimulation_%28Spiel%29) und [Tower Defense](http://de.wikipedia.org/wiki/Tower_Defense).
