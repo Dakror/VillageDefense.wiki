@@ -4,6 +4,8 @@
   * Bau eines Gebäudes abbrechen
 
 * Die mittlere Maustaste wird benutzt, um die Karte zu verschieben, wenn sie nicht vollständig auf den Bildschirm passt.
+* Während des Platzierens von Gebäuden kann mit Hoch- und nach Untenscrollen die Orientierung mancher Gebäude verändert werden.
+
 * Mit F11 kann zwischen Vollbild und Fenstermodus gewechselt werden.
 
 ## Gameplay
