@@ -1,3 +1,25 @@
+# English
+
+## Controls
+* Everything in the game is controlled with the left mouse button **except:**
+  * Tell Villagers where to go(either point on the map or a resource to collect)
+  * Cancelation of building construction
+
+* Use the middle mouse button to move the camera.
+* While building some buildings can be rotated using the scrollwheel.
+
+* Toggle Fullscreen / windowed using F11.
+* Show extended resource stats using Space.
+
+## Gameplay
+The game is a mixture of City building and tower defense.
+
+The player has to simultaneously manage resources and villagaers and also protect his main base from the monsters attacking in waves.
+
+---
+
+# German / Deutsch
+
 ## Steuerung
 * Im Spiel wird alles mit der linken Maustaste ausgeführt, **außer:**
   * Einwohnern ein Ziel zuweisen(entweder Punkt auf der Karte oder Rohstoffvorkommen)
