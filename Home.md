@@ -1,11 +1,11 @@
 # English
 
 ## Controls
-* Everything in the game is controlled with the left mouse button **except:**
+* Everything in the game is controlled with the left mouse button **except** for these things 
   * Tell Villagers where to go(either point on the map or a resource to collect)
   * Cancelation of building construction
 
-* Use the middle mouse button to move the camera.
+* Use the middle mouse button to move the camera (or the arrow keys).
 * While building some buildings can be rotated using the scrollwheel.
 
 * Toggle Fullscreen / windowed using F11.
